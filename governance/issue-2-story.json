@@ -1,0 +1,12 @@
+{
+  "issueNumber": 2,
+  "status": "READY",
+  "acceptanceCriteria": [
+    "Tasks can be filtered by Low, Medium or High priority",
+    "An invalid priority filter is rejected",
+    "Filtering an empty or unmatched result returns an empty list",
+    "Existing task fields remain unchanged"
+  ],
+  "approvedBy": "workshop-product-owner",
+  "implementationAllowed": true
+}

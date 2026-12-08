@@ -1,0 +1,12 @@
+{
+  "issueNumber": 1,
+  "status": "READY",
+  "acceptanceCriteria": [
+    "Priority supports Low, Medium and High",
+    "Default priority is Medium",
+    "Invalid priorities are rejected",
+    "Existing tasks remain compatible"
+  ],
+  "approvedBy": "workshop-product-owner",
+  "implementationAllowed": true
+}
